@@ -2,6 +2,8 @@
 
 End-to-end portfolio project built with Python, statistical inference, Cohort Analysis, RFM segmentation, and an interactive **Streamlit** Web App.
 
+![Demo](docs/demo.gif)
+
 ## Key Business Findings
 - **A/B Testing (`ab_data.csv` — 290,584 clean users):** `control` (`12.0386%`) vs `treatment` (`11.8808%`, delta `-0.1578%`, 95% CI `[-0.3938%, +0.0781%]`, Z-test `p = 0.1899`, Chi-Square `p = 0.1918`). **Decision: NO-GO for roll-out** of the new landing page without further iterations.
 - **Cohort Retention (*Online Retail II UCI* — 805,549 clean rows):** average Month-1 retention rate of **21.17%**, highlighting strong seasonality and the need for post-first-order reactivation flows.
@@ -19,6 +21,7 @@ End-to-end portfolio project built with Python, statistical inference, Cohort An
 3. Launch the web app:
    ```bash
    streamlit run app/streamlit_app.py
+   ```
 
 ---
 Built by **Mohamed Hamam**
